@@ -28,9 +28,15 @@
 - https://nsq.io/deployment/docker.html
 - docker-compose 部署
 
+### admin 管理后台: 
+
+- http://localhost:14171/nodes
+- `4171` 端口映射
+
+
 ### 部署成功测试: 
 
-- 4161 端口映射的宿主机端口. 
+- `4161` 端口映射的宿主机端口. 
 
 ```
 # 服务验证:
