@@ -1,0 +1,34 @@
+
+
+
+# nsq:
+
+- 消息队列
+- nsq 最初是由 bitly 公司开源出来的一款简单易用的分布式消息中间件，它可用于大规模系统中的实时消息服务，并且每天能够处理数亿级别的消息。
+- https://github.com/nsqio/nsq
+- dockerfile: https://github.com/nsqio/nsq/blob/master/Dockerfile
+
+## 用户案例: 
+
+- 头条
+- 有赞
+
+
+## 有赞版本: 
+
+- https://github.com/youzan/nsq
+- docker: https://github.com/youzan/nsq/blob/master/Dockerfile
+
+
+## install: 
+
+- https://nsq.io/deployment/docker.html
+- docker-compose 部署
+
+
+## admin ui: 
+
+- 非常简陋, 只是集群的状态展示.
+
+
+
