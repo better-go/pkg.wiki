@@ -19,11 +19,19 @@
 - https://github.com/youzan/nsq
 - docker: https://github.com/youzan/nsq/blob/master/Dockerfile
 
+## 架构特征: 
+
+- nsqd是nsq里面保存数据的服务
 
 ## install: 
 
 - https://nsq.io/deployment/docker.html
 - docker-compose 部署
+
+### ref: 
+
+- [docker 搭建nsq集群](https://studygolang.com/articles/26791)
+- [nsq消息队列部署以及使用](https://www.jianshu.com/p/517d45038950)
 
 
 ## admin ui: 
