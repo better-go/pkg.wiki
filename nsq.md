@@ -28,6 +28,18 @@
 - https://nsq.io/deployment/docker.html
 - docker-compose 部署
 
+### 部署成功测试: 
+
+- 4161 端口映射的宿主机端口. 
+
+```
+# 服务验证:
+test.nsq:
+	#  container port 4161 端口映射
+	curl http://127.0.0.1:14161/ping
+
+```
+
 ### ref: 
 
 - [docker 搭建nsq集群](https://studygolang.com/articles/26791)
